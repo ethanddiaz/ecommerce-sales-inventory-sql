@@ -18,6 +18,7 @@ An end-to-end relational data analysis project evaluating **250,000+ e-commerce 
 ## How to Run Locally
 ```bash
 python generate_and_analyze.py
+```
 
 ## Key Results (Verified Output)
 - **Database Scale:** 250,000 transactions across 5,000 customers and 25 SKUs built in ~8.2s.
