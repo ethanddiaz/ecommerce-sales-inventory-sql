@@ -33,5 +33,9 @@ python visualize_results.py
 ### 1. Net Revenue by Region & Customer Segment
 ![Net Revenue by Region and Segment](assets/revenue_by_region_segment.png)
 
+## Business Recommendations
+- **Urgent Inventory Replenishment:** Trigger immediate purchase orders for the 5 critical SKUs (`SKU-104`, `SKU-110`, `SKU-119`, `SKU-102`, `SKU-107`) with less than 0.4 days of supply remaining to prevent lost revenue on high-margin electronics and audio items.
+- **Regional Growth Focus:** Prioritize retention campaigns and inventory allocation in the **Coastal** and **Metro** regions, which lead overall net revenue driven heavily by the `Consumer` segment ($4.71M and $4.43M respectively).
+- **Return Rate Monitoring:** Audit product quality and listing accuracy on high-volume SKUs to keep the overall return rate below the current **5.97%** baseline.
 ### 2. Inventory Stockout Risk & Days of Supply
 ![Stockout Risk Alert](assets/stockout_risk_alert.png)
