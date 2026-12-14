@@ -18,3 +18,17 @@ An end-to-end relational data analysis project evaluating **250,000+ e-commerce 
 ## How to Run Locally
 ```bash
 python generate_and_analyze.py
+
+## Key Results (Verified Output)
+- **Database Scale:** 250,000 transactions across 5,000 customers and 25 SKUs built in ~8.2s.
+- **Order Performance:** 227,552 completed orders | 468,203 units sold | **5.97%** return rate.
+- **Financial Summary:** **$42,929,739.80** Net Revenue | **$18,098,480.80** Net Profit (~42.16% net margin).
+- **Inventory Risk:** Identified **10 out of 25 SKUs** below safe reorder thresholds, with 5 SKUs flagged as `CRITICAL - Immediate Restock` (< 0.5 days of supply remaining).
+
+## Visual Analysis & Dashboards
+
+### 1. Net Revenue by Region & Customer Segment
+![Net Revenue by Region and Segment](assets/revenue_by_region_segment.png)
+
+### 2. Inventory Stockout Risk & Days of Supply
+![Stockout Risk Alert](assets/stockout_risk_alert.png)
