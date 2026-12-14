@@ -16,7 +16,6 @@ An end-to-end relational data analysis project evaluating **250,000+ e-commerce 
 - Window functions (`RANK() OVER (PARTITION BY ...)`) for category-level SKU ranking.
 
 ## How to Run Locally
-## How to Run Locally
 ```bash
 pip install pandas matplotlib
 python generate_and_analyze.py
